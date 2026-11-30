@@ -63,7 +63,7 @@ const RIGHT_UP = [...body,
 export default {
   id: 'cedric',
   name: 'Cédric Notredame',
-  class: 'Archmage of Alignment',
+  class: 'Just best PI',
   motto: 'Every good alignment starts with a T-Coffee.',
   realms: ['egp', 'hpp', 'robotics'],
   stats: { ALIGNMENT: 10, NEXTFLOW: 10, 'T-COFFEE': 10, MENTORING: 10, VISION: 10 },
