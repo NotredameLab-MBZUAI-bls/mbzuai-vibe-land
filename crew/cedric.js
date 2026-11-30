@@ -64,7 +64,7 @@ export default {
   id: 'cedric',
   name: 'Cédric Notredame',
   class: 'Just best PI',
-  motto: 'Every good alignment starts with a T-Coffee.',
+  motto: 'What about tcoffee?',
   realms: ['egp', 'hpp', 'robotics'],
   stats: { ALIGNMENT: 10, NEXTFLOW: 10, 'T-COFFEE': 10, MENTORING: 10, VISION: 10 },
   skills: ['T-Coffee', 'Nextflow', 'Multiple alignment', 'Negotiation'],
