@@ -52,7 +52,7 @@ export default {
   class: 'Abyssal Bio-Wraith',
   motto: "It's Embedding time!",
   realms: ['egp', 'hpp', 'robotics'],
-  stats: {PROCRASTINATION: 1, JUDGING: 0, CURIOSITY: 10, COFFEE: 5},
+  stats: { PROCRASTINAT: 1, JUDGING: 1, CURIOSITY: 10, COFFEE: 5 },
   skills: ['Embedding', 'Procrastinating', 'judging', 'More embedding'],
   sprite: {
     palette,

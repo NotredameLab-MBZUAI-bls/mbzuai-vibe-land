@@ -51,7 +51,7 @@ The repo lives in the lab org [NotredameLab-MBZUAI-bls](https://github.com/Notre
 | `motto` | yes | Your speech bubble, up to 90 characters. |
 | `realms` | yes | Ids of the realms you work in, e.g. `['robotics', 'egp']`. You walk around inside each one and show in its party. `[]` keeps you at HQ. |
 | `github` | no | Your GitHub username; your card links to it. |
-| `stats` | no | Up to 6 stats, each a whole number from 1 to 10, names up to 12 characters. |
+| `stats` | no | Up to 6 stats, each a whole number from 1 to 10, names up to 16 characters. |
 | `skills` | no | Up to 8 short strings. |
 | `sprite` | yes | Your pixel art (below). |
 | `fx` | no | A function that draws effects on top of you every frame (below). |
