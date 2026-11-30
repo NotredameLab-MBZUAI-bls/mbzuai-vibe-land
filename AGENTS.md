@@ -58,7 +58,7 @@ The repo lives in the lab org [NotredameLab-MBZUAI-bls](https://github.com/Notre
 
 ### The sprite
 
-- At most **16 pixels wide and 24 tall**. Every row of every frame has the same length.
+- At most **16 pixels wide and 24 tall** (the PI, `crew/cedric.js`, gets up to 20×30). Every row of every frame has the same length.
 - One character per pixel. `.` is transparent. Every other character must be a key in `palette`, and every colour must be a hex code like `#a1b2c3`.
 - Face the viewer. The game mirrors you when you walk left, so put anything one-sided (a weapon, a bag) on the right side of the picture.
 - `frames[0]` is standing still. Up to 3 more frames play in turn while you walk (legs apart is enough).

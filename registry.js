@@ -10,6 +10,7 @@ export const realms = [
 
 // Crew: one file each, crew/<id>.js
 export const crew = [
+  'cedric',
   'gabriele',
   'hannah',
   'vangelis'
