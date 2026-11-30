@@ -12,8 +12,5 @@ export const realms = [
 export const crew = [
   'gabriele',
   'vangelis',
-];
-
-export const crew = [
-  'hannah',
+  'hannah'
 ];
