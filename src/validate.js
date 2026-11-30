@@ -44,7 +44,7 @@ export function checkCrew(c, fileId, realmIds) {
   if (c.stats !== undefined) {
     const e = Object.entries(c.stats || {});
     if (e.length > 6) errs.push(`${where}: at most 6 stats`);
-    for (const [k, v] of e) if (!str(k, 12) || !Number.isInteger(v) || v < 1 || v > 10) errs.push(`${where}: stat ${k} must be a whole number 1-10 (name up to 12 characters)`);
+    for (const [k, v] of e) if (!str(k, 16) || !Number.isInteger(v) || v < 1 || v > 10) errs.push(`${where}: stat ${k} must be a whole number 1-10 (name up to 16 characters)`);
   }
   if (c.skills !== undefined && (!Array.isArray(c.skills) || c.skills.length > 8 || !c.skills.every(s => str(s, 24))))
     errs.push(`${where}: skills must be up to 8 short strings`);
