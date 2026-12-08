@@ -49,11 +49,11 @@ export default {
   id: 'gabriele',
   name: 'Gabriele Vazzana',
   github: 'gabryvzz',
-  class: 'Abyssal Bio-Wraith',
+  class: 'Bio-Wraith',
   motto: "It's Embedding time!",
   realms: ['egp', 'hpp', 'robotics'],
-  stats: { PROCRASTINATION: 1, JUDGING: 1, CURIOSITY: 10, COFFEE: 5 },
-  skills: ['Embedding', 'Procrastinating', 'judging', 'More embedding'],
+  stats: { PROCRASTINATION: 10, JUDGING: 1, CURIOSITY: 10, COFFEE: 5 },
+  skills: ['Embedding', 'Procrastination', 'judging', 'More embeddings'],
   sprite: {
     palette,
     frames: [
