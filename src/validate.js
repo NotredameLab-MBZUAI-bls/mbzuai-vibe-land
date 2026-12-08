@@ -3,8 +3,8 @@
 import { W, H, HQ } from './pixel.js';
 
 const ID = /^[a-z0-9][a-z0-9-]{0,30}$/;
-// The PI stands a head taller than the rest of the crew.
-const PI = 'cedric';
+// Professors stand a head taller than the rest of the crew.
+const PROFESSORS = ['cedric', 'cesare'];
 const str = (v, max) => typeof v === 'string' && v.trim().length > 0 && v.length <= max;
 
 export function checkSprite(sprite, where, maxW = 16, maxH = 24) {
@@ -51,7 +51,7 @@ export function checkCrew(c, fileId, realmIds) {
   if (c.skills !== undefined && (!Array.isArray(c.skills) || c.skills.length > 8 || !c.skills.every(s => str(s, 24))))
     errs.push(`${where}: skills must be up to 8 short strings`);
   if (c.fx !== undefined && typeof c.fx !== 'function') errs.push(`${where}: fx must be a function`);
-  return errs.concat(fileId === PI ? checkSprite(c.sprite, where, 20, 30) : checkSprite(c.sprite, where));
+  return errs.concat(PROFESSORS.includes(fileId) ? checkSprite(c.sprite, where, 20, 30) : checkSprite(c.sprite, where));
 }
 
 export function checkRealm(r, dirId) {
