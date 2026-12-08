@@ -3,7 +3,7 @@
 
 export const W = 640, H = 360;
 // The lab's home island on the world map; realms must not overlap it.
-export const HQ = { x: 318, y: 196, rx: 84, ry: 46 };
+export const HQ = { x: 314, y: 196, rx: 94, ry: 56 };
 
 // Deterministic random numbers, so decorations stay put between frames.
 export function rng(seed = 1) {

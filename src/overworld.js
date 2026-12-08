@@ -5,7 +5,7 @@ import { W, H, HQ, rng, palm } from './pixel.js';
 // Where the next realm could go; hidden once a realm sits there.
 export const UNCHARTED = { x: 130, y: 282, rx: 70, ry: 38 };
 // Where the crew stroll on the HQ plaza (feet positions).
-export const PLAZA = { x: HQ.x - 56, y: HQ.y + 10, w: 112, h: 22 };
+export const PLAZA = { x: HQ.x - 68, y: HQ.y + 10, w: 136, h: 28 };
 
 const SEA = '#2a6f97';
 const near = (a, b, pad = 8) => Math.abs(a.x - b.x) < a.rx + b.rx + pad && Math.abs(a.y - b.y) < a.ry + b.ry + pad;
@@ -62,8 +62,8 @@ function drawChannels(p, t, realms, islands) {
 function drawHQ(p, t) {
   const { x, rx, ry } = HQ, y0 = HQ.y, y = y0 + 10; // the lab sits on the island, not on its rim
   p.island(x, y0, rx, ry, { ground: '#6fbf5a' });
-  p.oval(x, y0 + 14, 66, 24, '#e9dcc0');
-  p.oval(x, y0 + 14, 60, 20, '#efe4cc');
+  p.oval(x, y0 + 14, 76, 28, '#e9dcc0');
+  p.oval(x, y0 + 14, 70, 24, '#efe4cc');
   // The lab: twin towers, a rose window with a turning helix (yes, it's a pun on the PI's name).
   const stone = '#ddd6c6', shade = '#b9b09d', roof = '#3e4a5c';
   p.rect(x - 26, y - 44, 52, 30, stone);
@@ -89,7 +89,7 @@ function drawHQ(p, t) {
   p.rect(x - 5, y - 24, 10, 10, '#4a3527');
   p.rect(x - 4, y - 23, 8, 9, '#6b4c35');
   // Palms and lamps around the plaza.
-  for (const [px, py] of [[x - 70, y0 + 4], [x + 68, y0 + 2], [x - 58, y0 + 30], [x + 56, y0 + 32]]) palm(p, px, py, t);
+  for (const [px, py] of [[x - 80, y0 + 2], [x + 78, y0], [x - 84, y0 + 22], [x + 82, y0 + 24]]) palm(p, px, py, t);
   for (const lx of [x - 44, x + 44]) {
     p.rect(lx, y - 10, 1, 12, '#3b3b3b');
     p.rect(lx - 1, y - 12, 3, 2, (Math.floor(t * 2) % 5) ? '#ffe08a' : '#fff4c4');

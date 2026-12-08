@@ -3,7 +3,7 @@
 // Scene: a night plaza where a hologram body is scanned while the towers go up.
 import { hazard } from '../../src/pixel.js';
 
-const PROGRESS = 10;
+const PROGRESS = 20;
 const HOLO = '#5ef2ff';
 const BODY = [
   '.....xxxx.....', '....xxxxxx....', '....xxxxxx....', '....xxxxxx....', '.....xxxx.....',
@@ -38,17 +38,22 @@ export default {
   tag: 'HPP',
   status: 'construction',
   progress: PROGRESS,
-  blurb: 'Under construction: deep phenotypes, from a scan to a story.',
+  blurb: 'A 25-year deep-phenotyping study of the UAE population. Now: arranging data access.',
   about: [
-    'This realm is still being built. The towers go up as the lab writes in what the project is, who is on it and what comes next.',
-    'Working on HPP? Add a paragraph here, list the quests, link the repos, and put yourself in the party (see AGENTS.md).',
+    'The Human Phenotype Project (HPP) is a long-term deep-phenotyping study led in the UAE by MBZUAI. Over 25 years it follows volunteers through medical history, lifestyle, imaging, blood tests, continuous glucose and sleep monitoring and multi-omics, to learn to predict disease years before it shows.',
+    'Our part: the sequencing side. We plan to bring reproducible Nextflow and nf-core pipelines to the HPP omics, working inside the project\'s secure research environment, where the data stays.',
+    'Where we are: the work is being agreed. Access to the data is under negotiation right now, and the towers go up once it is in place.',
   ],
   quests: [
-    { title: 'Write the realm: what HPP is and our part in it', done: false },
-    { title: 'List the first quests and the people on them', done: false },
-    { title: 'Link the repos and docs', done: false },
+    { title: 'Write the realm: what HPP is and our part in it', done: true },
+    { title: 'Agree data access (under negotiation now)', done: false },
+    { title: 'Set up our workspace in the secure research environment', done: false },
+    { title: 'First reproducible pipeline run on HPP data', done: false },
   ],
-  links: [],
+  links: [
+    { label: 'HPP UAE', url: 'https://hpp.mbzuai.ac.ae/' },
+    { label: 'HPP in Nature Medicine (2025)', url: 'https://doi.org/10.1038/s41591-025-03790-9' },
+  ],
   map: { x: 500, y: 282, rx: 84, ry: 44 },
   walk: { x: 40, y: 296, w: 330, h: 44 },
 
